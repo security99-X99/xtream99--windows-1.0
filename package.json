@@ -1,0 +1,37 @@
+{
+  "name": "xtream99",
+  "version": "1.4.0",
+  "description": "X99 - media player (M3U, Xtream, EPG, Catch Up)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64 --publish never"
+  },
+  "build": {
+    "appId": "app.xtream99.player",
+    "productName": "X99",
+    "files": [
+      "index.html",
+      "crypto.js",
+      "sw.js",
+      "manifest.json",
+      "config.js",
+      "main.js",
+      "preload.js",
+      "updater.js",
+      "package.json",
+      "release-public.pem",
+      "release.json",
+      "icon-*.png"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icon-512.png"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "author": "X99"
+}
